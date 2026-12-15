@@ -7,3 +7,5 @@ P0-00 归档：当前私有仓库读写权限已确认；参考基线五文件�
 
 ## P0-01 独立初审交付（2026-12-14 PT）
 已实际核对原始基线，Gemini原Docs与转录正文一致、12原图MD5一致及逐图审查；ChatGPT Drive 镜像回读通过。新增[独立审查及差异矩阵](../02-research/P0-01/independent-review.md)、[证据账本](../02-research/P0-01/evidence-ledger.md)、[工程重算](../02-research/P0-01/engineering-recalc.md)、[视觉审查](../02-research/P0-01/visual-audit.md)、[P1/P2计划](../02-research/P1-P2/research-plan.md)与[竞品种子](../02-research/P1-P2/competitor-seeds.tsv)。纠正Misen整重、B+B价格、KEITH透明盖遗漏、玻璃减重归因；不冻结架构。G01 [正式任务](../03-collaboration/G01-gemini-task.md) 已写Drive并回读，待Gemini实际执行，Issue #1保持open。P1公开竞品与P2有限定性已启动；Amazon真实销量/VOC/WTP/供应商与实际工程、合规、FTO未验证。P0门未最终通过；下一步并行采集P1数据和Gemini独立评审，再P2选ASIN。原始成果保留。
+
+任务追踪：[Issue #1 P0-01](https://github.com/CatAiko/lightweight-metal-meal-prep-containers/issues/1)；[Issue #2 G01](https://github.com/CatAiko/lightweight-metal-meal-prep-containers/issues/2)；[Issue #3 P1/P2](https://github.com/CatAiko/lightweight-metal-meal-prep-containers/issues/3)。均开放，P1先收集、P2后选样；非已执行Gemini。
