@@ -1,0 +1,12 @@
+source_id	brand_model	classification	channel	price_usd	vessels	capacity	weight_g	lid	amazon_asin	amazon_sales	limitation
+E01	Misenware mixed	direct	DTC	99	3	700/1100/1500ml	554/628/680 (body+lid spec sum)	tempered glass+silicone	unknown	unknown	weight not measured; independent sample differs
+E02/E03	KEITH Ti5386	direct	brand/TW distributor	49.99 list	1	800ml	352 (TW distributor)	tempered glass+silicone	unknown	unknown	US listed promo expired; no US measured weight
+E04	Black+Blum Meal Prep	adjacent	DTC	59.95	3	20/30/40 fl oz	238/269/320 (brand)	PP+silicone vent	unknown	unknown	variants stock vary
+E07	U-Konserve square trio	adjacent	DTC	49.99	3	15/30/50 fl oz	unknown	silicone	unknown	unknown	different lid sizes
+E08	Hydro Flask set	adjacent	DTC	79.95	3	2/3.5/5 cups	unknown	unknown	unknown	unknown	out of stock page
+E09	KEITH Ti5327/8/9	titanium alternative	DTC	49.99/55.99/61.99 list	1 each	800/1000/1200ml	170/200/225	metal non-leakproof	unknown	unknown	not Ti5386
+E10	IKEA 365+ rectangular	adjacent	IKEA	unknown	1	34 fl oz	unknown	plastic latch	unknown	unknown	low price comparator
+E11	Klean Kanteen Rise Meal	adjacent	DTC	32.95	1	34 fl oz	unknown	silicone	unknown	unknown	coated body
+E12	Urban Green rectangular 4pack	direct lead	retailer	60.52	4	28/42 fl oz	unknown	glass+silicone	unknown	unknown	retailer claims; ASIN brand primary evidence needed
+E13	Anyday shallow	glass architecture control	DTC	unknown	1	7 cups	unknown	borosilicate+metal+silicone	unknown	unknown	glass body
+E14	Cuitisan 980ml	adjacent	HK brand	unknown	1	980ml	unknown	plastic/silicone	unknown	unknown	US price and lid details pending

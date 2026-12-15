@@ -10,3 +10,6 @@
 - [Gemini六张原图](https://drive.google.com/drive/folders/17s3zvTE9LY-7gL_U5w6cIVclBKa577nX)
 - [ChatGPT六张生成资产](https://drive.google.com/drive/folders/13W85VPy_a0ScXHsgX2dw9d1Tdyq439vl)
 归档保留原始文件名称、内容及不公开状态；Gemini六图移动前后MD5相同。两份报告原结论均未验收，引用和视觉需P0-01审查。
+
+
+P0-01 增补（原始文件不覆盖）：[ChatGPT V1.0原归档镜像（包含指令、需求、证据索引）](https://docs.google.com/document/d/1TyNbtvkkAFauNqS7NAtNYzK0joBQvCaAKxT3C-kbhio/edit)；[G01任务](https://docs.google.com/document/d/12uZKE3DxGSMVG42ZJb0ZvklOxKodPm5_6hOlfTZhyRo/edit)。新增证据与原证据分离见 02-research/P0-01/evidence-ledger.md。
